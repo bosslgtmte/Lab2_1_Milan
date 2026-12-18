@@ -1,7 +1,6 @@
 # Lab2_1_Milan
 Grade Calculator
 
-A command-line Python program that takes three grades, computes the average, assigns a letter grade, and shows how the result changes with a bonus. Made for CSCC 103: Intermediate Programming, Laboratory Activity 2.1, at Notre Dame of Marbel University.
 
 Features
 Averages three subject grades
@@ -27,4 +26,3 @@ Grades outside that range show "Please enter a valid grade." and the program ask
 Entering text instead of a number stops the program with an error. Handling that is not part of this version.
 
 
-Denver Milan, BS Computer Science, NDMU
